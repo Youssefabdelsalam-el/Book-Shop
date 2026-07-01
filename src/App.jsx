@@ -9,6 +9,8 @@ import Forget from "./pages/Forget";
 import Resetpass from "./pages/Resetpass";
 import Createpass from "./pages/Createpass";
 import Homebeforelogin from "./pages/Homebeforelogin";
+import BooksPage from "./pages/BooksPage";
+import SingelPage from "./pages/SingelPage";
 export default function App() {
   return (
     <>
@@ -22,6 +24,8 @@ export default function App() {
         <Route path="/forget" element={<Forget/>}/>
         <Route path="/resetpass" element={<Resetpass/>}/>
         <Route path="/createpass" element={<Createpass/>}/>
+        <Route path="/books" element={<BooksPage/>}/>
+        <Route path="/singelpage/:id" element={<SingelPage/>}/>
       </Routes>
       <Footer />
     </BrowserRouter>

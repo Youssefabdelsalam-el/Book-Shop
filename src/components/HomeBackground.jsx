@@ -1,9 +1,9 @@
 import React from 'react'
 
-export default function HomeBackground() {
+export default function HomeBackground({img , style}) {
   return (
     <div className='HomeBackgrond relative overflow-hidden'>
-        <img className=' w-full h-201' src="Home Background.png" alt="" />
+        <img className={style} src={img} alt="" />
     </div>
   )
 }
